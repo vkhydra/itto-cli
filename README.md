@@ -1,27 +1,23 @@
-# itto-cli ⚡
+# itto-cli
 
-Um gerenciador de tarefas para terminal focado em velocidade extrema. Construído em Go, 100% offline e focado em produtividade para desenvolvedores.
+Um gerenciador de tarefas simples, rápido e focado no terminal, desenvolvido em Go.
 
-## 🚀 O Projeto
+## Como instalar
 
-O **itto-cli** nasceu para resolver a lentidão de abrir aplicativos pesados ou abas no navegador apenas para anotar uma pendência rápida. Ele atua como um comando nativo no seu terminal, salvando os dados localmente.
+Para compilar e instalar a ferramenta globalmente no seu computador, rode o comando abaixo na raiz do projeto:
 
-## ✨ Funcionalidades (Em desenvolvimento)
+`go build -o $(go env GOPATH)/bin/itto main.go`
 
-- Adicionar tarefas rapidamente via terminal.
-- Listar tarefas pendentes.
-- Concluir tarefas sem usar o mouse.
-- Armazenamento 100% local e seguro.
+## Como usar
 
-## 🛠️ Tecnologias
+Adicionar uma nova tarefa:
+`itto add "Sua tarefa aqui"`
 
-- [Go (Golang)](https://go.dev/)
+Listar todas as tarefas salvas:
+`itto list`
 
-## 💻 Como testar o projeto inicial
+Marcar uma tarefa como concluída:
+`itto done <ID>`
 
-1. Clone o repositório:
-   `git clone https://github.com/seu-usuario/itto-cli.git`
-2. Entre na pasta:
-   `cd itto-cli`
-3. Rode o arquivo principal:
-   `go run main.go`
+Apagar uma tarefa permanentemente:
+`itto del <ID>`
